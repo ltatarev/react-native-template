@@ -18,6 +18,13 @@
   version. Run
   `bundle exec pod update React-Core-prebuilt ReactNativeDependencies --no-repo-update`
   in `ios/`.
+- The app uses CocoaPods. Do not run `npx react-native spm add`: Unistyles,
+  Nitro Modules, MMKV, Device Info and Haptic Feedback do not support Swift
+  Package Manager yet. If the app was created without `--skip-spm` and `init`
+  printed `Setting up Swift Package Manager failed`, run `yarn` and then
+  `yarn pod-install`.
+- `RCTUseAssetCatalog` in `Info.plist` compiles the JavaScript image assets into
+  `RNAssets.bundle`. Do a clean build after you change it.
 - On Ruby 3.2 or later, Bundler resolves `CFPropertyList` 3.0.8, because
   3.0.9 declares `required_ruby_version < 3.2`. Keep 3.0.8 in `Gemfile.lock`.
 

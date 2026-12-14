@@ -2,7 +2,7 @@
 
 # 📱 React Native Template
 
-![react native](https://img.shields.io/badge/React%20Native-0.88.1-61dafb?style=flat-square)
+![react native](https://img.shields.io/badge/React%20Native-0.89.0-61dafb?style=flat-square)
 ![react](https://img.shields.io/badge/React-19.3.1-c084fc?style=flat-square)
 ![node](https://img.shields.io/badge/Node-%3E%3D22.13-6e8a52?style=flat-square)
 ![license](https://img.shields.io/badge/license-MIT-64748b?style=flat-square)
@@ -19,7 +19,8 @@ procedures the moment you generate an app. See
 
 ```sh
 npx @react-native-community/cli@latest init MyApp \
-  --template https://github.com/ltatarev/react-native-template.git
+  --template https://github.com/ltatarev/react-native-template.git \
+  --skip-spm
 ```
 
 ## ⚡ Usage
@@ -28,18 +29,22 @@ Make sure your machine is ready for React Native development, then create a new
 app from the template:
 
 ```sh
-npx @react-native-community/cli@latest init MyApp --template https://github.com/ltatarev/react-native-template.git
+npx @react-native-community/cli@latest init MyApp --template https://github.com/ltatarev/react-native-template.git --skip-spm
 ```
 
 Replace `MyApp` with your app name. If `npx` asks to install
 `@react-native-community/cli`, confirm with `y`.
+
+Keep `--skip-spm`. Without it, `init` on macOS moves the iOS project to Swift
+Package Manager, and that setup fails: Unistyles, Nitro Modules, MMKV, Device
+Info and Haptic Feedback do not support it yet. The template uses CocoaPods.
 
 Do not use `npx react-native init`; React Native now treats that command as
 deprecated and exits before creating the app.
 
 Current template runtime:
 
-- React Native `0.88.1`
+- React Native `0.89.0`
 - React `19.3.1`
 - Node.js `>=22.13.0`
 - Yarn `4.17.0`
@@ -54,7 +59,7 @@ From a generated app or the `template/` directory in this repository:
 corepack enable
 yarn
 bundle install
-yarn install-pods
+yarn pod-install
 ```
 
 Run the app:
@@ -75,7 +80,7 @@ yarn android
 | `yarn madge`        | Check circular dependencies.                  |
 | `yarn madge:image`  | Generate a dependency graph image.            |
 | `yarn sanity`       | Run lint, TypeScript, and Madge checks.       |
-| `yarn install-pods` | Install iOS Pods through Bundler.             |
+| `yarn pod-install`  | Install iOS Pods through Bundler.             |
 
 ## 🏗️ Architecture
 
