@@ -63,9 +63,9 @@
     "@react-native/babel-preset": "0.88.1",
     "@react-native/metro-config": "0.88.1",
     "@react-native/typescript-config": "0.88.1",
-    "@rozenite/metro": "^1.13.0",
-    "@rozenite/mmkv-plugin": "^1.13.0",
-    "@rozenite/redux-devtools-plugin": "^1.13.0",
+    "@rozenite/metro": "^2.8.1",
+    "@rozenite/redux-devtools-plugin": "^2.8.1",
+    "@rozenite/storage-plugin": "^2.8.1",
     "@types/jest": "^29.5.13",
     "@types/react": "^19.3.0",
     "@types/react-test-renderer": "^19.3.0",
@@ -79,7 +79,7 @@
     "prettier": "^3.9.10",
     "react-native-svg-transformer": "^1.5.3",
     "react-test-renderer": "19.3.1",
-    "rozenite": "^1.13.0",
+    "rozenite": "^2.8.1",
     "typescript": "^6.0.3"
   },
   "jest": {

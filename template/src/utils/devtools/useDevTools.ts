@@ -1,6 +1,10 @@
+import { useMemo } from 'react';
 import type { MMKV } from 'react-native-mmkv';
-import { useMMKVDevTools } from '@rozenite/mmkv-plugin';
 import { useReduxDevToolsAgentTools } from '@rozenite/redux-devtools-plugin';
+import {
+  createMMKVStorageAdapter,
+  useRozeniteStoragePlugin,
+} from '@rozenite/storage-plugin';
 
 export type DevToolsTargets = {
   /** Keyed by MMKV instance id. v4 does not expose an id to read back. */
@@ -17,6 +21,11 @@ export type DevToolsTargets = {
  * `__DEV__` fork around them would be the one thing that breaks a release.
  */
 export function useDevTools({ storages }: DevToolsTargets): void {
-  useMMKVDevTools({ storages });
+  const adapters = useMemo(
+    () => [createMMKVStorageAdapter({ storages })],
+    [storages],
+  );
+
+  useRozeniteStoragePlugin({ storages: adapters });
   useReduxDevToolsAgentTools();
 }

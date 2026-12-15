@@ -8,7 +8,7 @@ a storage SDK directly.
 Two MMKV instances, split by lifecycle rather than by feature. Both are created
 once in `src/utils/storage/instances.ts`, keyed by the id they carry on disk —
 v4 does not hand an id back off an instance, so that record is the only way
-anything downstream (including the `utils/devtools` MMKV panel) can say which
+anything downstream (including the `utils/devtools` storage panel) can say which
 store a key came from. Nothing outside `instances.ts` calls `createMMKV`.
 
 ### Redux Storage
