@@ -26,7 +26,7 @@ for (const requiredPath of [
   'template/.claude/skills/add-feature/SKILL.md',
   'template/.claude/skills/build-ui/SKILL.md',
   'template/.claude/skills/validate-change/SKILL.md',
-  'template/.claude/skills/rozenite-agent/SKILL.md',
+  'template/.claude/skills/rozenite/SKILL.md',
 ]) {
   assert.ok(
     packagedPaths.has(requiredPath),

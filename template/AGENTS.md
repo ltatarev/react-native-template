@@ -260,16 +260,19 @@ for a screenshot of the debugger.
 
 - Start Metro with `yarn start:debug` (`WITH_ROZENITE=true`). A plain
   `yarn start` leaves Rozenite off, and the agent CLI answers 404.
-- Drive it with the `rozenite-agent` skill in `.claude/skills/`: create a
-  session, then call a domain. The built-in ones are `console`, `network`,
-  `react`, `performance` and `memory`; the app also serves `redux-devtools`
-  and `mmkv`.
+- Drive it with the `rozenite` skill in `.claude/skills/`, which reads its
+  instructions from the installed CLI (`npx rozenite skills list`). Call a
+  domain directly, such as `npx rozenite agent console getMessages`; the first
+  call opens the session. The built-in domains are `console`, `network`,
+  `react`, `performance` and `memory`; the app also serves `redux-devtools` and
+  `storage`, which holds both MMKV instances.
 - Opening a session disconnects React Native DevTools — the platform allows one
-  debugger connection at a time. Stop the session to get the DevTools back.
+  debugger connection at a time. Run `npx rozenite agent session stop` to get
+  the DevTools back.
 - `utils/devtools` is the only place that imports `@rozenite/*`. The Redux
-  enhancer is on the store, and the MMKV panel is mounted by `DevToolsHost` in
-  the shell. Every plugin swaps itself for a no-op in a release bundle, so none
-  of it is gated on `__DEV__` by hand.
+  enhancer is on the store, and the storage panel is mounted by `DevToolsHost`
+  in the shell. Every plugin swaps itself for a no-op in a release bundle, so
+  none of it is gated on `__DEV__` by hand.
 - Adding a panel means adding its plugin to `utils/devtools`, not importing a
   `@rozenite/*` package into feature code.
 
@@ -283,7 +286,7 @@ so they work on a fresh clone with no install step:
 - `build-ui` — building screens and components to the `theme/ui` + Unistyles +
   i18n + accessibility standard described above.
 - `validate-change` — the check-selection and handoff procedure for a change.
-- `rozenite-agent` — driving the running app through Rozenite (see Live
+- `rozenite` — driving the running app through Rozenite (see Live
   Debugging).
 
 Reach for them rather than re-deriving the conventions from this file.
