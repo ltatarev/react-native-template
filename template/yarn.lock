@@ -1599,6 +1599,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/runtime@npm:^7.29.7 || ^8.0.0":
+  version: 8.1.7
+  resolution: "@babel/runtime@npm:8.1.7"
+  checksum: 10/320e350e498f5da097673fa1b5c4cdbf6b93e5cb536b6b50e4c1758a36aa6a30a50fd8e85f2c2b26353cff67e44e5f25a567db9aa54587a5df912c4d4f49de46
+  languageName: node
+  linkType: hard
+
 "@babel/template@npm:^7.0.0, @babel/template@npm:^7.24.7, @babel/template@npm:^7.28.6, @babel/template@npm:^7.29.7, @babel/template@npm:^7.3.3":
   version: 7.29.7
   resolution: "@babel/template@npm:7.29.7"
@@ -1635,6 +1642,51 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@base-ui/react@npm:^1.7.0":
+  version: 1.9.0
+  resolution: "@base-ui/react@npm:1.9.0"
+  dependencies:
+    "@babel/runtime": "npm:^7.29.7 || ^8.0.0"
+    "@base-ui/utils": "npm:0.5.0"
+    "@floating-ui/react-dom": "npm:^2.1.9"
+    "@floating-ui/utils": "npm:^0.2.12"
+    use-sync-external-store: "npm:^1.7.0"
+  peerDependencies:
+    "@date-fns/tz": ^1.2.0
+    "@types/react": ^17 || ^18 || ^19
+    date-fns: ^4.0.0
+    react: ^17 || ^18 || ^19
+    react-dom: ^17 || ^18 || ^19
+  peerDependenciesMeta:
+    "@date-fns/tz":
+      optional: true
+    "@types/react":
+      optional: true
+    date-fns:
+      optional: true
+  checksum: 10/f17ddb171cca513b29c1a893c7ab874cd18bfb784f93ef14ff5d113e5daf2dca4434ed123c198a911f20b9186ffc58991fe74f0549dac988a4c8d5bb9280b173
+  languageName: node
+  linkType: hard
+
+"@base-ui/utils@npm:0.5.0":
+  version: 0.5.0
+  resolution: "@base-ui/utils@npm:0.5.0"
+  dependencies:
+    "@babel/runtime": "npm:^7.29.7 || ^8.0.0"
+    "@floating-ui/utils": "npm:^0.2.12"
+    reselect: "npm:^5.3.0"
+    use-sync-external-store: "npm:^1.7.0"
+  peerDependencies:
+    "@types/react": ^17 || ^18 || ^19
+    react: ^17 || ^18 || ^19
+    react-dom: ^17 || ^18 || ^19
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10/f015dc3bc6c47bbb9f20e186e6165d9318ea975955966a432a46c2549a6b0013bca03e98f8ca283432362ca74dd355111a043e50e8276a78675f74f3f106130c
+  languageName: node
+  linkType: hard
+
 "@bcoe/v8-coverage@npm:^0.2.3":
   version: 0.2.3
   resolution: "@bcoe/v8-coverage@npm:0.2.3"
@@ -1660,6 +1712,31 @@ __metadata:
     picocolors: "npm:^1.0.0"
     sisteransi: "npm:^1.0.5"
   checksum: 10/3159002db77f029e47a1bde7aebb7b233bffed867c41ded3daf9986accfa4bda0b248ed5f17d483cd34446a480a37764f2c94df0a7960f5744cf30f426c14ed6
+  languageName: node
+  linkType: hard
+
+"@electron-internal/extract-zip@npm:^1.0.1":
+  version: 1.0.11
+  resolution: "@electron-internal/extract-zip@npm:1.0.11"
+  checksum: 10/e197ae6220aa97c2cc8c93ca0ea40bbe1a10758e98ea23508529560ab764058b231f7fdc308571eb862073e91e693f78ccb22ce85f5d54054f90b1d76819b898
+  languageName: node
+  linkType: hard
+
+"@electron/get@npm:^5.0.0":
+  version: 5.1.0
+  resolution: "@electron/get@npm:5.1.0"
+  dependencies:
+    debug: "npm:^4.1.1"
+    env-paths: "npm:^3.0.0"
+    graceful-fs: "npm:^4.2.11"
+    progress: "npm:^2.0.3"
+    semver: "npm:^7.6.3"
+    sumchecker: "npm:^3.0.1"
+    undici: "npm:^7.24.4"
+  dependenciesMeta:
+    undici:
+      optional: true
+  checksum: 10/e9ff8716d1f777a09aee8efe7761b5b6db1c0f572222cf10b8cf4d4f1f88c71c131ec41880030ee9c00ed00e55953e0d07e2cc12f526c98a985bc828c3861ec4
   languageName: node
   linkType: hard
 
@@ -1857,6 +1934,44 @@ __metadata:
   version: 1.0.0
   resolution: "@expo/sdk-runtime-versions@npm:1.0.0"
   checksum: 10/0942d5a356f590e8dc795761456cc48b3e2d6a38ad2a02d6774efcdc5a70424e05623b4e3e5d2fec0cdc30f40dde05c14391c781607eed3971bf8676518bfd9d
+  languageName: node
+  linkType: hard
+
+"@floating-ui/core@npm:^1.8.0":
+  version: 1.8.0
+  resolution: "@floating-ui/core@npm:1.8.0"
+  dependencies:
+    "@floating-ui/utils": "npm:^0.2.12"
+  checksum: 10/762cd5677fd4e82597db2efdd8f1e81d248eac5615d8be755e1bbb5f12a14c56a6bccd735676374d4914db7ccb3f09ec405ec7433e8c48a5521f5d66dc8dd5d6
+  languageName: node
+  linkType: hard
+
+"@floating-ui/dom@npm:^1.8.0":
+  version: 1.8.0
+  resolution: "@floating-ui/dom@npm:1.8.0"
+  dependencies:
+    "@floating-ui/core": "npm:^1.8.0"
+    "@floating-ui/utils": "npm:^0.2.12"
+  checksum: 10/2e7d75fb702875a62795dd8529569f27eff53167768d75476056d6bf824a1ba608177a8877ed9d728eadb5787b4bd07b043fb2c3125b7ad2505a398680b323c0
+  languageName: node
+  linkType: hard
+
+"@floating-ui/react-dom@npm:^2.1.9":
+  version: 2.1.9
+  resolution: "@floating-ui/react-dom@npm:2.1.9"
+  dependencies:
+    "@floating-ui/dom": "npm:^1.8.0"
+  peerDependencies:
+    react: ">=16.8.0"
+    react-dom: ">=16.8.0"
+  checksum: 10/d775609760291d0f1477a9e23fc3508a35bcda1f36601d74bd3e94b817841b266914fa9964697963cb1ac09b451e51283a2ce25f0c3719d0aca761e327bdee43
+  languageName: node
+  linkType: hard
+
+"@floating-ui/utils@npm:^0.2.12":
+  version: 0.2.12
+  resolution: "@floating-ui/utils@npm:0.2.12"
+  checksum: 10/ec4e176fb22d33d75df752c5acf82dcaacae40ed2d09c1a5015cb4081318fff20260db216678e952344b95f90c6b43214762b69eba7c51556ecd82c35a795cff
   languageName: node
   linkType: hard
 
@@ -3119,122 +3234,192 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rozenite/agent-bridge@npm:1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/agent-bridge@npm:1.13.0"
+"@rozenite/agent-bridge@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/agent-bridge@npm:2.8.1"
   dependencies:
-    "@rozenite/agent-shared": "npm:1.13.0"
-    "@rozenite/plugin-bridge": "npm:1.13.0"
+    "@rozenite/agent-shared": "npm:2.8.1"
+    "@rozenite/plugin-bridge": "npm:2.8.1"
     tslib: "npm:^2.3.0"
   peerDependencies:
     react: ">=17"
-  checksum: 10/d82681fc817acde8438bbcb80c95c919ac1cea0482d6665b59166a17124ad36af0321856602124c586d194ec10a632543f39c0784cd2873cda7503ab05eefd06
+  checksum: 10/024f1356693339127f3bf7c9e8fad93621a40697c8e686992b6096907850e6b2310564265ce9a6fc32a67fa09e5de7a7b265306dbd2819d905c1ea72ba91aed3
   languageName: node
   linkType: hard
 
-"@rozenite/agent-sdk@npm:1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/agent-sdk@npm:1.13.0"
+"@rozenite/agent-sdk@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/agent-sdk@npm:2.8.1"
   dependencies:
-    "@rozenite/agent-shared": "npm:1.13.0"
+    "@rozenite/agent-shared": "npm:2.8.1"
+    "@rozenite/tools": "npm:2.8.1"
     tslib: "npm:^2.3.0"
-  checksum: 10/3db5f134d7b25ee2fd668065a86341f1770f2cf13f38e04baa0201be0fcb281ddacee3cdfb2a5b498fa8efec2c83cd2b04f0fbddbf260375debbab3de92da257
+  checksum: 10/898dab2542c66fc981d447c87225a3f78485ee56d6fc9ab074c6a749de8931e26ff702708c87df2699637f7108ce1da5dab64bc790a1bfd095b2bbba289cadb2
   languageName: node
   linkType: hard
 
-"@rozenite/agent-shared@npm:1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/agent-shared@npm:1.13.0"
+"@rozenite/agent-shared@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/agent-shared@npm:2.8.1"
   dependencies:
+    "@rozenite/tools": "npm:2.8.1"
     tslib: "npm:^2.3.0"
-  checksum: 10/c76a8d36d5601c376d15574c0d1a9f793bc5421a852ce4094266bb4279206ecf48198616ecb38f30874b035c300f6160ddfb7225bc7250c62da7c7bdbb42e363
+  checksum: 10/dd351d0c508cfce3191a4e61e8c5b9701cf9b15a3c64b8f54f67e91d4e830fa76056fe3824ff00bd0eb3681a401c0382b24d4a6c54abdb6549fcee0ccbe27417
   languageName: node
   linkType: hard
 
-"@rozenite/metro@npm:^1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/metro@npm:1.13.0"
+"@rozenite/app@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/app@npm:2.8.1"
+  checksum: 10/01b8ccecba62b30cc02f1fa2dcdf63bd9a6fda5f5afd9f7ee1c44bd60214241ca2995e08ecaf1ada6c2a637b1eba42d061cf9e6e1a213c6ee86b214ae569f770
+  languageName: node
+  linkType: hard
+
+"@rozenite/electron-app@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/electron-app@npm:2.8.1"
   dependencies:
-    "@rozenite/middleware": "npm:1.13.0"
-    "@rozenite/tools": "npm:1.13.0"
+    electron: "npm:^44.4.2"
+  bin:
+    rozenite-electron-app: ./bin/launch.js
+  checksum: 10/31931bff257c957e6b727a87c7dbcba654eaa81d2fe5e240ca54fb13dc28ab79fa88ac7955b1d9e6d697fe28a36d202f277343ce0aeb60409e243dab503d9182
+  languageName: node
+  linkType: hard
+
+"@rozenite/metro@npm:^2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/metro@npm:2.8.1"
+  dependencies:
+    "@rozenite/middleware": "npm:2.8.1"
+    "@rozenite/runtime": "npm:2.8.1"
+    "@rozenite/tools": "npm:2.8.1"
     tslib: "npm:^2.3.0"
-  checksum: 10/59c813c5a25208de52aa909ad0c65e2a370bfbdadf9a33767d43d9f325855bebd559d4134adedd72d33b5227997660993045e0eb79fc4188d5e63753f96296f8
+  checksum: 10/54c044d3e4e65e191dfcc46437ce7729b0bd589afbabffc62a8d520af07c3024e623f7007eeed46e99c8b52bb19942c8006b8da78d7edacb0ca6f45a5b7ae32d
   languageName: node
   linkType: hard
 
-"@rozenite/middleware@npm:1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/middleware@npm:1.13.0"
+"@rozenite/middleware@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/middleware@npm:2.8.1"
   dependencies:
-    "@rozenite/agent-shared": "npm:1.13.0"
-    "@rozenite/runtime": "npm:1.13.0"
-    "@rozenite/tools": "npm:1.13.0"
+    "@rozenite/agent-shared": "npm:2.8.1"
+    "@rozenite/app": "npm:2.8.1"
+    "@rozenite/runtime": "npm:2.8.1"
+    "@rozenite/shell": "npm:2.8.1"
+    "@rozenite/tools": "npm:2.8.1"
     express: "npm:^5.1.0"
     semver: "npm:^7.7.2"
     tslib: "npm:^2.3.0"
     ws: "npm:^8.18.3"
-  checksum: 10/bfb9899d01dda889328de462f928ffeb2cc0fa3a6270af496cb16a6010b622c5fbc91453013fb944625d93d37f441652bafcf3ceb632ee2f50a9ef95b25ef167
+  checksum: 10/cf55f37080a536eaf829687464005f327f5cfca0e199e30d04366f577680592e40664e401c3af221bbbc5ad1f079b5b70d522a09146d68a61bbeb08fe58b7727
   languageName: node
   linkType: hard
 
-"@rozenite/mmkv-plugin@npm:^1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/mmkv-plugin@npm:1.13.0"
-  dependencies:
-    "@rozenite/agent-bridge": "npm:1.13.0"
-    "@rozenite/agent-shared": "npm:1.13.0"
-    "@rozenite/plugin-bridge": "npm:1.13.0"
-    nanoevents: "npm:^9.1.0"
-  peerDependencies:
-    react: "*"
-    react-native: "*"
-    react-native-mmkv: "*"
-  checksum: 10/a1d7df9595a9615fff33f451c16919b1e059a624124f945e72138af828f01ee86078e4e4b1fe880cb2a757edd6139811c026b5b7ca3afaed76b1f438d4cd96cc
-  languageName: node
-  linkType: hard
-
-"@rozenite/plugin-bridge@npm:1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/plugin-bridge@npm:1.13.0"
+"@rozenite/plugin-bridge@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/plugin-bridge@npm:2.8.1"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
     react: ">=17"
-  checksum: 10/377da816dd81390f9c8f7036cac349bde0586784e55ef0ebefcb63b8b5fc84d9f397f3a6abf3a374721f5cf02cb075e1bdafac959c66d049846582433512bc06
+  checksum: 10/d678c454940bac1250e05912377f1fd0db340564cf37564afdcdda1f466674d9a0c5247c02549c7db1bff4f485baff284a82adebd8f8fb4cf9b98d388a07aab2
   languageName: node
   linkType: hard
 
-"@rozenite/redux-devtools-plugin@npm:^1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/redux-devtools-plugin@npm:1.13.0"
+"@rozenite/redux-devtools-plugin@npm:^2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/redux-devtools-plugin@npm:2.8.1"
   dependencies:
     "@redux-devtools/instrument": "npm:^2.2.0"
     "@redux-devtools/utils": "npm:^3.1.1"
-    "@rozenite/agent-bridge": "npm:1.13.0"
-    "@rozenite/agent-shared": "npm:1.13.0"
-    "@rozenite/plugin-bridge": "npm:1.13.0"
-    "@rozenite/tools": "npm:1.13.0"
+    "@rozenite/agent-bridge": "npm:2.8.1"
+    "@rozenite/agent-shared": "npm:2.8.1"
+    "@rozenite/plugin-bridge": "npm:2.8.1"
+    "@rozenite/tools": "npm:2.8.1"
     jsan: "npm:^3.1.14"
   peerDependencies:
     react: "*"
     react-native: "*"
-  checksum: 10/18bbc5cb02593fcae8bc65928892f1bd279643ef2bb58601ed5fe45fae2551025348451da4dac560dd98ba538d3f648d118355cf8abdc986e92038745d9cd122
+  checksum: 10/d299259b59b0b6bf594464055f19995db4bec3b7ebcb3fb7b8cfc95249c43355f4e68d5bdebd3d9ac9e5b1dbaa41aaf26832f8e29915ac29c1fa07172868731d
   languageName: node
   linkType: hard
 
-"@rozenite/runtime@npm:1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/runtime@npm:1.13.0"
+"@rozenite/runtime@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/runtime@npm:2.8.1"
   dependencies:
+    "@rozenite/tools": "npm:2.8.1"
     tslib: "npm:^2.3.0"
-  checksum: 10/78db6aab483ab6bf27fb5c210254b0df15a908910751318f7d3f9314f73fca11209f23d6dc4a0b755df814d28df8c0c2a2d92712280d87812853c87006b28b9c
+  checksum: 10/85e6113b8435bc5cedafaf18c5d2d15b6cd94da7d861820e3910a238f2c1f91d87529c5f83f3261ed05d1835f8166521d191b8808999636e787a02952a6d9b42
   languageName: node
   linkType: hard
 
-"@rozenite/tools@npm:1.13.0":
-  version: 1.13.0
-  resolution: "@rozenite/tools@npm:1.13.0"
-  checksum: 10/941fa2dc7d905703451c9ce19d2e1ab5dbd133bb5e2520b9b29dc14e44e9cd06f211c8ae3e51a168b8846caab11e98baaad52e20c1dfcadde14b715e8dd618f7
+"@rozenite/shell@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/shell@npm:2.8.1"
+  peerDependencies:
+    vitest: ^4.0.18
+  peerDependenciesMeta:
+    vitest:
+      optional: true
+  checksum: 10/ff40867fe704fc0a029d9da2f5bfc0648bf43e7dcbcb66eea0462a28d09b330aef576451d222e55f284b9c578b491f5b7235c6d9212fc9a5edd2c5ecf96a9d2b
+  languageName: node
+  linkType: hard
+
+"@rozenite/storage-plugin@npm:^2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/storage-plugin@npm:2.8.1"
+  dependencies:
+    "@rozenite/agent-bridge": "npm:2.8.1"
+    "@rozenite/agent-shared": "npm:2.8.1"
+    "@rozenite/plugin-bridge": "npm:2.8.1"
+    "@rozenite/ui": "npm:2.8.1"
+  peerDependencies:
+    "@react-native-async-storage/async-storage": "*"
+    expo-secure-store: "*"
+    react: "*"
+    react-native: "*"
+    react-native-keychain: "*"
+    react-native-mmkv: "*"
+  peerDependenciesMeta:
+    "@react-native-async-storage/async-storage":
+      optional: true
+    expo-secure-store:
+      optional: true
+    react-native-keychain:
+      optional: true
+    react-native-mmkv:
+      optional: true
+  checksum: 10/f4349b12650e851a8d6b88f6b287a31656b05461027793720e10559cb7f442ef72302b754e0d7bbc2211b470ede122e3d2b0a5ea7bf6b8d90a7fef742ba06a1e
+  languageName: node
+  linkType: hard
+
+"@rozenite/tools@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/tools@npm:2.8.1"
+  checksum: 10/57212e98b44619b5b836a43a89f2436b17971de1a438ed1a7131423e229545807fc8d927c82847dad3cb4bfdc777b3e4b8f7c4beb4055562a405463151b25647
+  languageName: node
+  linkType: hard
+
+"@rozenite/ui@npm:2.8.1":
+  version: 2.8.1
+  resolution: "@rozenite/ui@npm:2.8.1"
+  dependencies:
+    "@base-ui/react": "npm:^1.7.0"
+    "@tanstack/react-table": "npm:^8.21.3"
+    class-variance-authority: "npm:^0.7.1"
+    clsx: "npm:^2.1.1"
+    lucide-react: "npm:^0.577.0"
+    react-resizable-panels: "npm:^4.12.2"
+    react-virtuoso: "npm:^4.14.1"
+    tailwind-merge: "npm:^3.3.1"
+    tailwindcss: "npm:4.2.2"
+    tslib: "npm:^2.3.0"
+    tw-animate-css: "npm:^1.4.0"
+  peerDependencies:
+    react: ">=19"
+    react-dom: ">=19"
+  checksum: 10/29a8eeb3f7f4d5f23d7404996800019517d513b683d619a4697e32c6857a77b71867b02018c2ea66ae1759847722ef96ea26a22367fbfd6ef99856469a2ca18c
   languageName: node
   linkType: hard
 
@@ -3447,6 +3632,25 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tanstack/react-table@npm:^8.21.3":
+  version: 8.21.3
+  resolution: "@tanstack/react-table@npm:8.21.3"
+  dependencies:
+    "@tanstack/table-core": "npm:8.21.3"
+  peerDependencies:
+    react: ">=16.8"
+    react-dom: ">=16.8"
+  checksum: 10/a32217ebe64d24e71dea6a6742bc288dcabf389657b16805a1ab3f347d3dca8262759c45c604a1f65bd97925d5cbdfb66d1be7637100a12eb5b279bdd420962d
+  languageName: node
+  linkType: hard
+
+"@tanstack/table-core@npm:8.21.3":
+  version: 8.21.3
+  resolution: "@tanstack/table-core@npm:8.21.3"
+  checksum: 10/aa05e5f80110f0f56d66161e950668ea6ef3e2ea4f3a2ccd5d5980b39b4feea987245b20531aee2c6743e6edd12c0361503413b63090c807f88a61b19bfd04f3
+  languageName: node
+  linkType: hard
+
 "@tybys/wasm-util@npm:^0.10.3":
   version: 0.10.3
   resolution: "@tybys/wasm-util@npm:0.10.3"
@@ -3575,6 +3779,15 @@ __metadata:
   dependencies:
     undici-types: "npm:~8.3.0"
   checksum: 10/3829dd8c82e7d4858f3cc946ec9e5133c9fa39a0a9173874a6392230665121b42dac1b134e5e10ee132a5487293708c77df253cf41a125e9fd838cc3af72d700
+  languageName: node
+  linkType: hard
+
+"@types/node@npm:^24.9.0":
+  version: 24.19.5
+  resolution: "@types/node@npm:24.19.5"
+  dependencies:
+    undici-types: "npm:>=7.24.0 <7.24.7"
+  checksum: 10/685f15314003b3ef4b968495468b90021fcc6c721dab96dbb67bcd0b1dfca2cf987ad4b1620289161c0ce6b52c3c1632d649109ea9fbb137c097f2a8917f5cd5
   languageName: node
   linkType: hard
 
@@ -4736,6 +4949,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"class-variance-authority@npm:^0.7.1":
+  version: 0.7.1
+  resolution: "class-variance-authority@npm:0.7.1"
+  dependencies:
+    clsx: "npm:^2.1.1"
+  checksum: 10/27a1face3f5ee88caa7813743461977aef5110830dc8e8960e7c9570598b37ffb8b2760b4e5d738dc827b0eb9058ddd204e9002e9af0ef39b6851f6ea9aa82c1
+  languageName: node
+  linkType: hard
+
 "cli-cursor@npm:^3.1.0":
   version: 3.1.0
   resolution: "cli-cursor@npm:3.1.0"
@@ -4778,6 +5000,13 @@ __metadata:
   version: 1.0.4
   resolution: "clone@npm:1.0.4"
   checksum: 10/d06418b7335897209e77bdd430d04f882189582e67bd1f75a04565f3f07f5b3f119a9d670c943b6697d0afb100f03b866b3b8a1f91d4d02d72c4ecf2bb64b5dd
+  languageName: node
+  linkType: hard
+
+"clsx@npm:^2.1.1":
+  version: 2.1.1
+  resolution: "clsx@npm:2.1.1"
+  checksum: 10/cdfb57fa6c7649bbff98d9028c2f0de2f91c86f551179541cf784b1cfdc1562dcb951955f46d54d930a3879931a980e32a46b598acaea274728dbe068deca919
   languageName: node
   linkType: hard
 
@@ -5402,6 +5631,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"electron@npm:^44.4.2":
+  version: 44.12.2
+  resolution: "electron@npm:44.12.2"
+  dependencies:
+    "@electron-internal/extract-zip": "npm:^1.0.1"
+    "@electron/get": "npm:^5.0.0"
+    "@types/node": "npm:^24.9.0"
+  bin:
+    electron: cli.js
+    install-electron: install.js
+  checksum: 10/9941ba7a597a323d39ca2a5482abc376f8c8a85f69aab2020fdb13354346e969c0bc002a4cca983e6311021356b16668348dda1ad39a9178a5ab8dae6e8e7567
+  languageName: node
+  linkType: hard
+
 "emittery@npm:^0.13.1":
   version: 0.13.1
   resolution: "emittery@npm:0.13.1"
@@ -5448,6 +5691,13 @@ __metadata:
   version: 2.2.1
   resolution: "env-paths@npm:2.2.1"
   checksum: 10/65b5df55a8bab92229ab2b40dad3b387fad24613263d103a97f91c9fe43ceb21965cd3392b1ccb5d77088021e525c4e0481adb309625d0cb94ade1d1fb8dc17e
+  languageName: node
+  linkType: hard
+
+"env-paths@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "env-paths@npm:3.0.0"
+  checksum: 10/b2b0a0d0d9931a13d279c22ed94d78648a1cc5f408f05d47ff3e0c1616f0aa0c38fb33deec5e5be50497225d500607d57f9c8652c4d39c2f2b7608cd45768128
   languageName: node
   linkType: hard
 
@@ -6666,6 +6916,13 @@ __metadata:
   version: 4.2.11
   resolution: "graceful-fs@npm:4.2.11"
   checksum: 10/bf152d0ed1dc159239db1ba1f74fdbc40cb02f626770dcd5815c427ce0688c2635a06ed69af364396da4636d0408fcf7d4afdf7881724c3307e46aff30ca49e2
+  languageName: node
+  linkType: hard
+
+"graceful-fs@npm:^4.2.11":
+  version: 4.2.12
+  resolution: "graceful-fs@npm:4.2.12"
+  checksum: 10/80fdd8384a2bbc94cc32dca8b7fdf011c6bc11bb96c296c8329a3c3515010956921c5080c4bd2f1a1becdf7655e5fcc691afc63ebb0c1d3da5d6afe4a17d471f
   languageName: node
   linkType: hard
 
@@ -8146,6 +8403,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"lucide-react@npm:^0.577.0":
+  version: 0.577.0
+  resolution: "lucide-react@npm:0.577.0"
+  peerDependencies:
+    react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  checksum: 10/dcc834b83ff2b3fca4898672ead3ac3f6316c4c391a4ccfc94e5fdd4a08e834ab2d80de7503e3bc9f6fce8333d446c7263cfb5f6f4fc54b5f7569c4e53340e47
+  languageName: node
+  linkType: hard
+
 "make-dir@npm:^4.0.0":
   version: 4.0.0
   resolution: "make-dir@npm:4.0.0"
@@ -8653,9 +8919,9 @@ __metadata:
     "@react-navigation/native": "npm:7.5.1"
     "@react-navigation/native-stack": "npm:7.21.0"
     "@reduxjs/toolkit": "npm:^2.14.0"
-    "@rozenite/metro": "npm:^1.13.0"
-    "@rozenite/mmkv-plugin": "npm:^1.13.0"
-    "@rozenite/redux-devtools-plugin": "npm:^1.13.0"
+    "@rozenite/metro": "npm:^2.8.1"
+    "@rozenite/redux-devtools-plugin": "npm:^2.8.1"
+    "@rozenite/storage-plugin": "npm:^2.8.1"
     "@types/jest": "npm:^29.5.13"
     "@types/react": "npm:^19.3.0"
     "@types/react-test-renderer": "npm:^19.3.0"
@@ -8689,7 +8955,7 @@ __metadata:
     react-test-renderer: "npm:19.3.1"
     redux: "npm:^5.0.1"
     redux-persist: "npm:6.0.0"
-    rozenite: "npm:^1.13.0"
+    rozenite: "npm:^2.8.1"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
@@ -8712,13 +8978,6 @@ __metadata:
   version: 1.0.3
   resolution: "nano-spawn@npm:1.0.3"
   checksum: 10/72c56e68ae733c81c459a338fd51e2aa3be06b1cca746c2abe83df7acfac7eee008b01833f5a8781f4ac9fc1eafd23036a44755257a669dfcc2ff2453850822a
-  languageName: node
-  linkType: hard
-
-"nanoevents@npm:^9.1.0":
-  version: 9.1.0
-  resolution: "nanoevents@npm:9.1.0"
-  checksum: 10/77abbc15c4efc15518a0075b604e5db045e5d6184f4d08892c771928a84f53b1dd46138902213f66e8a9989e6c930168ca6441b80ff9098aec83c01a782bd42b
   languageName: node
   linkType: hard
 
@@ -9369,6 +9628,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"progress@npm:^2.0.3":
+  version: 2.0.3
+  resolution: "progress@npm:2.0.3"
+  checksum: 10/e6f0bcb71f716eee9dfac0fe8a2606e3704d6a64dd93baaf49fbadbc8499989a610fe14cf1bc6f61b6d6653c49408d94f4a94e124538084efd8e4cf525e0293d
+  languageName: node
+  linkType: hard
+
 "promise@npm:^8.3.0":
   version: 8.3.0
   resolution: "promise@npm:8.3.0"
@@ -9832,6 +10098,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-resizable-panels@npm:^4.12.2":
+  version: 4.27.3
+  resolution: "react-resizable-panels@npm:4.27.3"
+  peerDependencies:
+    "@types/react": ^18.2.6 || ^19.0.0
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10/b2172ae0a3ec99ab76a13c552bd4d211c1876b96085cb696df7191c38363abdcd2e3b1b80917806d74febe859b72c046f27e2f99470655fb9af03dadb4d20fb0
+  languageName: node
+  linkType: hard
+
 "react-test-renderer@npm:19.3.1":
   version: 19.3.1
   resolution: "react-test-renderer@npm:19.3.1"
@@ -9841,6 +10121,16 @@ __metadata:
   peerDependencies:
     react: ^19.3.1
   checksum: 10/f92bfc4862a44aacb98cca71e1037099e197fd61561e40944d44e174b1c72b4f27e3f9a53c4e61fa77574ce216ab8968c559a31f23710f5a4f413c1ed3b24f27
+  languageName: node
+  linkType: hard
+
+"react-virtuoso@npm:^4.14.1":
+  version: 4.18.26
+  resolution: "react-virtuoso@npm:4.18.26"
+  peerDependencies:
+    react: ">=16 || >=17 || >= 18 || >= 19"
+    react-dom: ">=16 || >=17 || >= 18 || >=19"
+  checksum: 10/509aeba90504272744ed7c40de23b60f888654c5465dcc500e4f1452981d9596b575cdea8440838e25197af3db9c44079412b49dca8fe8740d0511ea1ccd122e
   languageName: node
   linkType: hard
 
@@ -9993,7 +10283,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"reselect@npm:^5.1.0":
+"reselect@npm:^5.1.0, reselect@npm:^5.3.0":
   version: 5.3.0
   resolution: "reselect@npm:5.3.0"
   checksum: 10/743d82c7012133d035e13343cb33e6b45c26cd0b0f95868d692ac9736973b1b8050f28938c1d36f51105926a1a947a0f56c4f52d6c66a61db4995535efb3837b
@@ -10127,24 +10417,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rozenite@npm:^1.13.0":
-  version: 1.13.0
-  resolution: "rozenite@npm:1.13.0"
+"rozenite@npm:^2.8.1":
+  version: 2.8.1
+  resolution: "rozenite@npm:2.8.1"
   dependencies:
     "@clack/prompts": "npm:^0.11.0"
-    "@rozenite/agent-sdk": "npm:1.13.0"
-    "@rozenite/agent-shared": "npm:1.13.0"
-    "@rozenite/tools": "npm:1.13.0"
+    "@rozenite/agent-sdk": "npm:2.8.1"
+    "@rozenite/agent-shared": "npm:2.8.1"
+    "@rozenite/electron-app": "npm:2.8.1"
+    "@rozenite/tools": "npm:2.8.1"
     commander: "npm:^14.0.0"
     ejs: "npm:^3.1.10"
     is-unicode-supported: "npm:^2.1.0"
     nano-spawn: "npm:^1.0.2"
     picocolors: "npm:^1.1.1"
     validate-npm-package-name: "npm:^6.0.1"
-    ws: "npm:^8.18.3"
+  dependenciesMeta:
+    "@rozenite/electron-app":
+      optional: true
   bin:
-    rozenite: bin.js
-  checksum: 10/2370a9a3625dd7bdf1638386af9c8eff84520785b4cfbe536809bf5d8cd3c4f1ddffdc733b9e0625f321f508c5884c69a8db5c55beb4915bdb755d5bd3ae02a0
+    rozenite: ./bin.js
+  checksum: 10/efece0431bb83b8d9974541d97e022af50f142eb2eb4ec1461ce407c2c4d9e9b0685586a2e6fd3b0a8b914881b61c9e76c6516f0434cdd9f895304616a100147
   languageName: node
   linkType: hard
 
@@ -10234,6 +10527,15 @@ __metadata:
   bin:
     semver: bin/semver.js
   checksum: 10/9b01d2ff11e6e4a4539b7ca3c5f280c8704cb397a28504469f2ed4f00ad2194748d756647362a9712fff30984d15772ab7f083108c2fb508e2096ae9e708f22c
+  languageName: node
+  linkType: hard
+
+"semver@npm:^7.6.3":
+  version: 7.8.6
+  resolution: "semver@npm:7.8.6"
+  bin:
+    semver: bin/semver.js
+  checksum: 10/76fd62a781a9c58464e4d4b1b9c99c404063d8133fff8a0753e66b1bd826bfb720d843664e7ab1268c0fb7134d04df9f3b8788eb2f1000c509648e0eeac03921
   languageName: node
   linkType: hard
 
@@ -10882,6 +11184,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"sumchecker@npm:^3.0.1":
+  version: 3.0.1
+  resolution: "sumchecker@npm:3.0.1"
+  dependencies:
+    debug: "npm:^4.1.0"
+  checksum: 10/5c69776ce2b53040c952cfbca0f7b487b1ee993c55b6d5523f674ec075f30e031fd84b6706dc8ccc4deb9761b58f9925be8806a316e5eedff2286bb48cb75044
+  languageName: node
+  linkType: hard
+
 "supports-color@npm:^7.1.0":
   version: 7.2.0
   resolution: "supports-color@npm:7.2.0"
@@ -10928,6 +11239,20 @@ __metadata:
   bin:
     svgo: bin/svgo
   checksum: 10/5b5f2246f0c7112e4b7c9e0199f0fd69a1bb2d3dd3545b5d4abe8b962e43010c8fbea90a09a03da9441325fbc0dea5eb1f230a4e89ca757d3f90b310be323ab4
+  languageName: node
+  linkType: hard
+
+"tailwind-merge@npm:^3.3.1":
+  version: 3.7.3
+  resolution: "tailwind-merge@npm:3.7.3"
+  checksum: 10/47d0f4dd3b9598320c542c392894f941df20e24c332ec8b8cef44678d04bd015e24dd91a9afe9cebd16e4be6a2d6d2f712f746de1b5acf371fda9e291b6fd8e7
+  languageName: node
+  linkType: hard
+
+"tailwindcss@npm:4.2.2":
+  version: 4.2.2
+  resolution: "tailwindcss@npm:4.2.2"
+  checksum: 10/f468b441d32b7278e7e2639b0f95f59fb8a52678e8c3a027f636ec51006ed32f68aeb2e66eaf81b958b234745d2ccae4757e4ba5dda23c5e158065060f90aa78
   languageName: node
   linkType: hard
 
@@ -11041,6 +11366,13 @@ __metadata:
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: 10/3e2e043d5c2316461cb54e5c7fe02c30ef6dccb3384717ca22ae5c6b5bc95232a6241df19c622d9c73b809bea33b187f6dbc73030963e29950c2141bc32a79f7
+  languageName: node
+  linkType: hard
+
+"tw-animate-css@npm:^1.4.0":
+  version: 1.4.0
+  resolution: "tw-animate-css@npm:1.4.0"
+  checksum: 10/9d46c71b624bc7f9cf7a91c0ab3a04cfb22ba605a690961eea35689e368a8721add12815f59aa0fbf7092374acb24552f281351a83bf8b25414c52f4888f94ad
   languageName: node
   linkType: hard
 
@@ -11170,10 +11502,24 @@ __metadata:
   languageName: node
   linkType: hard
 
+"undici-types@npm:>=7.24.0 <7.24.7":
+  version: 7.24.6
+  resolution: "undici-types@npm:7.24.6"
+  checksum: 10/defc9538b952e3c15b8526596c591f7c1f0c7605ad27a2b7feddbea7ef2e3003f3eda2cdb051a3cb1a2185e3893100fd9cb925c799db99d48131ea63b5233d10
+  languageName: node
+  linkType: hard
+
 "undici-types@npm:~8.3.0":
   version: 8.3.0
   resolution: "undici-types@npm:8.3.0"
   checksum: 10/6681d2837ac75a75ac1cc46090aa2b8ddc7c6b8ecc295a6cdb06838752a730da3d8afeecf05e5ab7903160eafad3a8b6ffa1927e5ded260590f4d4fef18646d5
+  languageName: node
+  linkType: hard
+
+"undici@npm:^7.24.4":
+  version: 7.30.5
+  resolution: "undici@npm:7.30.5"
+  checksum: 10/aadb277129a9ba7e1c9fa60caf8378b010fb157dbd30b4bf5ad4f4be86f2d65906b2734a3df455198085406de3ffdb85ba0dfa048825fcdfdb4317a425565d75
   languageName: node
   linkType: hard
 
@@ -11343,6 +11689,15 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
   checksum: 10/b40ad2847ba220695bff2d4ba4f4d60391c0fb4fb012faa7a4c18eb38b69181936f5edc55a522c4d20a788d1a879b73c3810952c9d0fd128d01cb3f22042c09e
+  languageName: node
+  linkType: hard
+
+"use-sync-external-store@npm:^1.7.0":
+  version: 1.7.0
+  resolution: "use-sync-external-store@npm:1.7.0"
+  peerDependencies:
+    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  checksum: 10/cc102e193d079dda118846627f97ac8d34059ae7e1112188ed6330bd42a6b31c209cbb39923d4d663ddc42e5969913015778397131fcd3249909756c88ba9906
   languageName: node
   linkType: hard
 

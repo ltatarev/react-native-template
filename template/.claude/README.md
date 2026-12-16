@@ -13,7 +13,7 @@ who clones the repo.
 | `add-feature`     | Encodes this template's package-by-feature module boundaries.            |
 | `build-ui`        | Encodes the `theme/ui` + Unistyles + i18n + a11y house standard.         |
 | `validate-change` | Encodes the `yarn lint` / `tsc` / `test:unit` / `madge` handoff.         |
-| `rozenite-agent`  | Drives the Rozenite devtools this template wires up in `utils/devtools`. |
+| `rozenite`        | Drives the Rozenite devtools this template wires up in `utils/devtools`. |
 
 They are tracked in `../skills-lock.json`. Refresh them with:
 
