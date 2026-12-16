@@ -13,11 +13,11 @@
       "skillPath": "skills/build-ui/SKILL.md",
       "computedHash": "14f348bf174f0e3c4e004823e01a35a364486b9c81f143d53e4d9e1acecfd468"
     },
-    "rozenite-agent": {
+    "rozenite": {
       "source": "callstackincubator/rozenite",
       "sourceType": "github",
-      "skillPath": "packages/cli/skills/rozenite-agent/SKILL.md",
-      "computedHash": "3423f76c01e8daeefca11e317ec18f46c01188ed3cac0615f89e9fe44e29b278"
+      "skillPath": "packages/cli/skills/rozenite/SKILL.md",
+      "computedHash": "ad4af8526c7857048f884918fd5325fdf710b9faa2d0112e64c9f1492baf912e"
     },
     "validate-change": {
       "source": "ltatarev/skills",

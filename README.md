@@ -246,7 +246,7 @@ generated app's root:
 - `template/CONTEXT.md` — vocabulary and module boundaries
 - `template/docs/growing-the-app.md` — the shape each common next capability takes
 - `template/.claude/skills/` — vendored skills: `add-feature`, `build-ui`,
-  `validate-change`, `rozenite-agent`
+  `validate-change`, `rozenite`
 - `template/.claude/settings.json` — registers the rest of the library as a plugin
 
 See [💖 Companion skills](#-companion-skills) for how the two fit together.
@@ -264,7 +264,7 @@ A generated app gets them two ways.
 
 **Vendored.** `add-feature`, `build-ui` and `validate-change` are copied into
 `template/.claude/skills/` and pinned in `template/skills-lock.json`, alongside
-`rozenite-agent` for the live-debugging setup. They are committed, so they work
+`rozenite` for the live-debugging setup. They are committed, so they work
 on a fresh clone with no install step. Refresh them with:
 
 ```bash
