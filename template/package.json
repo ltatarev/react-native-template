@@ -84,6 +84,9 @@
   "jest": {
     "preset": "@react-native/jest-preset"
   },
+  "resolutions": {
+    "babel-plugin-module-resolver/glob": "^7.2.3"
+  },
   "engines": {
     "node": ">= 22.13.0"
   },
