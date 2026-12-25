@@ -2049,7 +2049,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/runtime@npm:^7.23.2, @babel/runtime@npm:^7.25.0, @babel/runtime@npm:^7.26.9, @babel/runtime@npm:^7.29.7":
+"@babel/runtime@npm:^7.23.2, @babel/runtime@npm:^7.25.0, @babel/runtime@npm:^7.26.9":
   version: 7.29.7
   resolution: "@babel/runtime@npm:7.29.7"
   checksum: 10/9883b4951787779fd382b121f22f92966d85f19434841f65fb00b2dfec232107e139683f47c6f252891826ad8ee18317b46c3a0e4819116a9885f47b46d7126a
@@ -9312,7 +9312,7 @@ __metadata:
     metro-react-native-babel-preset: "npm:0.77.0"
     prettier: "npm:^3.10.3"
     react: "npm:19.3.1"
-    react-i18next: "npm:^17.1.10"
+    react-i18next: "npm:^18.0.4"
     react-native: "npm:0.89.1"
     react-native-bootsplash: "npm:^7.4.1"
     react-native-device-info: "npm:15.0.2"
@@ -10116,25 +10116,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-i18next@npm:^17.1.10":
-  version: 17.1.10
-  resolution: "react-i18next@npm:17.1.10"
+"react-i18next@npm:^18.0.4":
+  version: 18.0.4
+  resolution: "react-i18next@npm:18.0.4"
   dependencies:
-    "@babel/runtime": "npm:^7.29.7"
     html-parse-stringify: "npm:^4.0.1"
-    use-sync-external-store: "npm:^1.6.0"
   peerDependencies:
-    i18next: ">= 26.2.0"
-    react: ">= 16.8.0"
+    "@types/react": "*"
+    i18next: ">= 27.0.1"
+    react: ">= 18.0.0"
     typescript: ^5 || ^6 || ^7
   peerDependenciesMeta:
-    react-dom:
-      optional: true
-    react-native:
+    "@types/react":
       optional: true
     typescript:
       optional: true
-  checksum: 10/5dd17bf491ad6ec6302e93296101b42d4c1d6e5f2c95cfd3721d810e70d74b6f0c4698e5c24cfdb9050f69d9add2faefbfefe59ba107f0dc4301cee202e573f3
+  checksum: 10/859e19ce19aa2dff6725d783c227136a151980865d93594600202fda2ab9043115d60bb8c3cdb1297d85e3045007ed33120ca31c4f8ad01f3195817e453e78e4
   languageName: node
   linkType: hard
 
@@ -12061,15 +12058,6 @@ __metadata:
   peerDependencies:
     react: ">=16.8"
   checksum: 10/67a245bf91b23ef0d2d2c8a52845da62e006867bd9d93a99ca4d2f859101fcd54c7afd4f5a3b8bb5d24283f516e7e41bd8226250ee39affc33bd1cfd622a5cfb
-  languageName: node
-  linkType: hard
-
-"use-sync-external-store@npm:^1.6.0":
-  version: 1.6.0
-  resolution: "use-sync-external-store@npm:1.6.0"
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10/b40ad2847ba220695bff2d4ba4f4d60391c0fb4fb012faa7a4c18eb38b69181936f5edc55a522c4d20a788d1a879b73c3810952c9d0fd128d01cb3f22042c09e
   languageName: node
   linkType: hard
 
