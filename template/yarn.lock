@@ -331,7 +331,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helper-plugin-utils@npm:^7.0.0, @babel/helper-plugin-utils@npm:^7.10.4, @babel/helper-plugin-utils@npm:^7.12.13, @babel/helper-plugin-utils@npm:^7.14.5, @babel/helper-plugin-utils@npm:^7.18.6, @babel/helper-plugin-utils@npm:^7.18.9, @babel/helper-plugin-utils@npm:^7.19.0, @babel/helper-plugin-utils@npm:^7.20.2, @babel/helper-plugin-utils@npm:^7.28.6, @babel/helper-plugin-utils@npm:^7.29.7, @babel/helper-plugin-utils@npm:^7.8.0, @babel/helper-plugin-utils@npm:^7.8.3":
+"@babel/helper-plugin-utils@npm:^7.0.0, @babel/helper-plugin-utils@npm:^7.10.4, @babel/helper-plugin-utils@npm:^7.12.13, @babel/helper-plugin-utils@npm:^7.14.5, @babel/helper-plugin-utils@npm:^7.18.6, @babel/helper-plugin-utils@npm:^7.18.9, @babel/helper-plugin-utils@npm:^7.20.2, @babel/helper-plugin-utils@npm:^7.28.6, @babel/helper-plugin-utils@npm:^7.29.7, @babel/helper-plugin-utils@npm:^7.8.0, @babel/helper-plugin-utils@npm:^7.8.3":
   version: 7.29.7
   resolution: "@babel/helper-plugin-utils@npm:7.29.7"
   checksum: 10/6d16929fe5c792bbc8e4d67e18d7c1be69d2f18992deaa3d94dc26541fec662e83cbeeaf7553c6867d068eb7aed4e0d5e3e137c1dd4d5bcfa286f8d772f1f457
@@ -342,6 +342,15 @@ __metadata:
   version: 7.29.17
   resolution: "@babel/helper-plugin-utils@npm:7.29.17"
   checksum: 10/b36e83bc6d875ba245fba9a9b700fedabe6e4d55bf2c6ba9099c65d4e8c4213094efcc660f5e04197ef7bc126edb8ea3ff298e491194f53a068b6b89f362e4a8
+  languageName: node
+  linkType: hard
+
+"@babel/helper-plugin-utils@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-plugin-utils@npm:8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/5761d0b6fd75e385ceb79d074839a595774bb7ae3b9e4347a68ba70cc7271f11694c14ac8b6cb8b515a1a06bfab883ec4dfc45966632f5202c29ccfc736b2ab8
   languageName: node
   linkType: hard
 
@@ -783,7 +792,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-syntax-flow@npm:^7.12.1, @babel/plugin-syntax-flow@npm:^7.18.0, @babel/plugin-syntax-flow@npm:^7.18.6, @babel/plugin-syntax-flow@npm:^7.29.7":
+"@babel/plugin-syntax-flow@npm:^7.12.1, @babel/plugin-syntax-flow@npm:^7.18.0, @babel/plugin-syntax-flow@npm:^7.29.7":
   version: 7.29.7
   resolution: "@babel/plugin-syntax-flow@npm:7.29.7"
   dependencies:
@@ -791,6 +800,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/3e03792bb20d4a0f2610df5d5af6c2ec8cbb5096a7576b24027eca60ac2b9e3a183d48255e4156fa94768322d82b13e77623f785ef556660de1c0efc5708e52a
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-syntax-flow@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-syntax-flow@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/29284ddfaf246dc50fe1a50990ca67fcef32e94c11717ff175351c10f07c38bd25276943da43800736d27132b7c69f80554e24f58881b20b5872dc8fa798b7e2
   languageName: node
   linkType: hard
 
@@ -1274,15 +1294,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-transform-flow-strip-types@npm:7.19.0":
-  version: 7.19.0
-  resolution: "@babel/plugin-transform-flow-strip-types@npm:7.19.0"
+"@babel/plugin-transform-flow-strip-types@npm:8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-flow-strip-types@npm:8.1.5"
   dependencies:
-    "@babel/helper-plugin-utils": "npm:^7.19.0"
-    "@babel/plugin-syntax-flow": "npm:^7.18.6"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/plugin-syntax-flow": "npm:^8.1.5"
   peerDependencies:
-    "@babel/core": ^7.0.0-0
-  checksum: 10/f2b48953c7a1b60989d1210d9c16e534976a733f2b8e89035b31938ed8ab7cb96a5279de4e7548dc67ab263ec5b9ab8d74b26870b556acba08e70c07926c38a8
+    "@babel/core": ^8.0.0
+  checksum: 10/45c62277010d20cae1902a37265133e7ead5e75c3cd1eb867f7d7fb27b6653ed6dd2cb2fcfa06955ded521cbd4372108d50e65c31ee04e0291facc36e327620f
   languageName: node
   linkType: hard
 
@@ -9282,7 +9302,7 @@ __metadata:
     "@babel/plugin-proposal-class-properties": "npm:7.18.6"
     "@babel/plugin-proposal-export-namespace-from": "npm:7.18.9"
     "@babel/plugin-transform-classes": "npm:7.29.19"
-    "@babel/plugin-transform-flow-strip-types": "npm:7.19.0"
+    "@babel/plugin-transform-flow-strip-types": "npm:8.1.5"
     "@babel/preset-env": "npm:^7.29.17"
     "@babel/runtime": "npm:^7.29.19"
     "@ltatarev/eslint-config-react-native": "npm:3.0.4"
